@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Safex</string>
+    <string name="title_activity_main">Safex</string>
+    <string name="package_name">com.safex.app</string>
+    <string name="custom_url_scheme">com.safex.app</string>
+</resources>
